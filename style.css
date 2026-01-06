@@ -1,5 +1,5 @@
 * {
-  font-family: "Barlow", sans-serif;
+  font-family: "Open Sans", sans-serif;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -23,11 +23,24 @@
   -o-border-radius: 5px;
   padding: 18px 35px;
 }
+
+section-heading {
+  max-width: 827px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 35px;
+  margin-bottom: 30px;
+}
 /* main style */
 body {
 }
+/* heading style */
 header {
   background-color: #fff8f3;
+  background: url("./images/developer.png"), url("./images/header_bg.png"),
+    #fff8f3;
+  background-position: top left, bottom right;
+  background-repeat: no-repeat;
   padding-top: 50px;
 
   > nav {
@@ -54,6 +67,92 @@ header {
         text-decoration: none;
         color: #474747;
         font-size: 20px;
+      }
+    }
+  }
+
+  /* banner section css */
+  > section {
+    /* border: 2px solid red; */
+    margin: 45px 38px 0 230px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .banner-content {
+      width: 585px;
+      h2 {
+        font-size: 45px;
+        font-weight: 600;
+        color: #474747;
+        margin-bottom: 5px;
+      }
+
+      h1 {
+        font-size: 85px;
+        font-weight: bold;
+        color: #181818;
+        margin-bottom: 20px;
+      }
+
+      p {
+        font-size: 18px;
+        color: #757575;
+        line-height: 30px;
+        margin-bottom: 30px;
+      }
+    }
+
+    .banner-img {
+      max-width: 585px;
+      vertical-align: middle;
+    }
+  }
+}
+
+#about {
+  padding-top: 130px;
+  border: 2px solid red;
+
+  > .about-container {
+    width: 70%;
+    max-width: 1140px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #fff8f3;
+    padding: 131px 156px;
+
+    .section-heading {
+      max-width: 827px;
+      text-align: center;
+
+      h2 {
+        font-size: 35px;
+        margin-bottom: 30px;
+      }
+
+      p {
+        font-size: 18px;
+        margin-bottom: 30px;
+        line-height: 30px;
+        color: #757575;
+      }
+    }
+
+    > .about-info {
+      display: flex;
+      justify-content: space-around;
+
+      .info-card {
+        p {
+          font-size: 20px;
+          line-height: 30px;
+          color: #757575;
+        }
+
+        h2 {
+          font-size: 20px;
+        }
       }
     }
   }
